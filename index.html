@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  PROJETO : 3B Burguers
+  AUTORIA : REDESIGNER PPM · redesigner.com.br
+  ARQUIVO : index.html · Versão 3.7.0
+  ============================================================================
+  NOTAS DE IMPLEMENTAÇÃO:
+  - As imagens devem estar na RAIZ do projeto (ex: burger1.webp).
+  - cardapio.js deve ser carregado ANTES de script.js.
+  - Os textos com [INSERIR DADO REAL] devem ser preenchidos pela loja.
+  ============================================================================
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>3B Burguers | Hambúrguer artesanal em Santana, São Paulo</title>
+  <meta name="description" content="Burgers de 160g na chapa, smash de 70g e milkshakes artesanais em Santana, São Paulo. Monte o pedido e envie pelo WhatsApp em dois toques.">
+  
+  <!-- Site em avaliação: não deve ser indexado. Remover a linha abaixo ao publicar. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- SEO e Compartilhamento (definir a URL canônica final ao publicar) -->
+  <meta property="og:title" content="3B Burguers | Hambúrguer artesanal em Santana">
+  <meta property="og:description" content="Monte o pedido no cardápio e envie pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="hero.webp"><!-- [INSERIR DADO REAL: URL absoluta da imagem após publicar] -->
+
+  <!-- Ícones -->
+  <link rel="icon" type="image/webp" sizes="32x32" href="favicon-32.webp">
+  <link rel="icon" type="image/webp" sizes="192x192" href="favicon-192.webp">
+  <meta name="theme-color" content="#0F0D0B">
+
+  <!-- Tipografia Premium: Anton (Títulos) + Fraunces (Corpo/Serifada) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet">
+  
+  <!-- Estilos e Scripts -->
+  <link rel="stylesheet" href="style.css">
+  <!-- IMPORTANTE: Ordem correta para não quebrar o parser -->
+  <script src="cardapio.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- ===== HEADER / MENU ===== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="logo.webp" alt="3B Burguers, início" width="150" height="150">
+      </a>
+      
+      <nav aria-label="Navegação principal">
+        <button class="header__toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+          <span class="header__toggle-icon" aria-hidden="true"></span>
+          <span class="sr-only">Abrir menu</span>
+        </button>
+        
+        <ul id="menu-principal" class="header__menu">
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#como-pedir">Como pedir</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><button type="button" class="header__cta" data-whatsapp>Peça agora</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="topo" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__slider">
+          <img class="hero__slide hero__slide--active" src="hero.webp" alt="" width="1536" height="1024" fetchpriority="high">
+          <img class="hero__slide" src="molhos.webp" alt="" width="1536" height="1024">
+          <!-- Slides extras: carregam sob demanda para não pesar a abertura da página -->
+          <img class="hero__slide" src="smash2.webp" alt="" width="1254" height="1254" loading="lazy">
+          <img class="hero__slide" src="add1.webp" alt="" width="2048" height="2048" loading="lazy">
+          <img class="hero__slide" src="veg.webp" alt="" width="512" height="512" loading="lazy">
+        </div>
+        <div class="hero__veil"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow"><span class="hero__dot"></span>Hamburgueria artesanal · Santana, São Paulo</p>
+          <h1 id="hero-title" class="hero__title">
+            <span class="hero__title-main">Hambúrguer<br>feito na chapa.</span>
+            <span class="hero__title-sub">Pedido em <em>dois toques</em>.</span>
+          </h1>
+          <p class="hero__lead">Burgers de 160g, smash de 70g e milkshakes de 360ml. Escolha no cardápio e envie o pedido direto pelo WhatsApp. A loja confirma valor e prazo na conversa.</p>
+          
+          <div class="hero__actions">
+            <a href="#cardapio" class="btn btn--primary">
+              Ver cardápio
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <button type="button" class="btn btn--ghost" data-whatsapp>WhatsApp</button>
+            <a href="https://3bburguers.menudino.com/" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">Abrir app</a>
+          </div>
+        </div>
+
+        <!-- Camadas recortadas de hero.png, animadas de cima para baixo (@keyframes montar) -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="stack">
+            <img class="stack__layer stack__layer--5" src="hero-camada5.webp" alt="" width="660" height="158">
+            <img class="stack__layer stack__layer--4" src="hero-camada4.webp" alt="" width="779" height="138">
+            <img class="stack__layer stack__layer--3" src="hero-camada3.webp" alt="" width="876" height="232">
+            <img class="stack__layer stack__layer--2" src="hero-camada2.webp" alt="" width="833" height="220">
+            <img class="stack__layer stack__layer--1" src="hero-camada1.webp" alt="" width="798" height="232">
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__foot">
+        <span class="hero__meta">Rua Francisca Júlia · 340 — Santana</span>
+        <div class="hero__dots" id="hero-dots"></div>
+        <span class="hero__meta">Qua–Dom · 18h–23h<span class="status" id="status-loja" role="status"></span></span>
+      </div>
+    </section>
+
+    <!-- ===== CARDÁPIO ===== -->
+    <section id="cardapio" class="section" aria-labelledby="cardapio-title">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__eyebrow">01 / Cardápio</span>
+          <h2 id="cardapio-title" class="section__title">Escolha <em>seu</em> burger</h2>
+          <p class="section__lead">Toque em Adicionar, revise o pedido e envie pelo WhatsApp. A loja confirma valor final e prazo na conversa.</p>
+        </header>
+
+        <!-- Barra de Busca -->
+        <div class="busca" role="search">
+          <label for="busca" class="sr-only">Procure um burger ou ingrediente</label>
+          <div class="busca__campo">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="M21 21l-4.35-4.35"></path>
+            </svg>
+            <input id="busca" type="search" placeholder="Busque por nome ou ingrediente (ex: bacon, catupiry...)" autocomplete="off" enterkeyhint="search">
+          </div>
+          <p class="busca__info" id="busca-info" role="status"></p>
+        </div>
+      </div>
+      
+      <nav class="chips" id="chips" aria-label="Categorias do cardápio"></nav>
+      
+      <div class="container" id="cardapio-lista">
+        <p class="vazio" id="busca-vazio" hidden>Nenhum item encontrado. Tente buscar por outro ingrediente.</p>
+        <noscript>Ative o JavaScript para ver o cardápio ou acesse <a href="https://3bburguers.menudino.com/" rel="noopener noreferrer">3bburguers.menudino.com</a>.</noscript>
+      </div>
+    </section>
+
+    <!-- ===== COMO PEDIR ===== -->
+    <section id="como-pedir" class="section section--dark" aria-labelledby="como-title">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__eyebrow section__eyebrow--light">02 / Como pedir</span>
+          <h2 id="como-title" class="section__title">Como <em>pedir</em></h2>
+        </header>
+        <ol class="steps__list">
+          <li>
+            <span class="steps__num">01</span>
+            <div><strong>Escolha</strong><p>Ajuste as quantidades no cardápio. Cada item aparece com valor à vista.</p></div>
+          </li>
+          <li>
+            <span class="steps__num">02</span>
+            <div><strong>Revise</strong><p>O carrinho fica no rodapé. Confira os itens antes de enviar.</p></div>
+          </li>
+          <li>
+            <span class="steps__num">03</span>
+            <div><strong>Envie</strong><p>A mensagem já vai pronta com os itens e o total parcial pelo WhatsApp.</p></div>
+          </li>
+          <li>
+            <span class="steps__num">04</span>
+            <div><strong>Combine</strong><p>Entrega ou retirada, forma de pagamento e horário — direto com a loja.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== LOCALIZAÇÃO ===== -->
+    <section id="localizacao" class="section" aria-labelledby="loc-title">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__eyebrow">03 / Localização</span>
+          <h2 id="loc-title" class="section__title">Onde <em>estamos</em></h2>
+        </header>
+        <div class="loc">
+          <div class="loc__info">
+            <address class="loc__address">
+              Rua Francisca Júlia, 340<br>
+              Santana · São Paulo — SP<br>
+              02403-011
+            </address>
+            <p class="loc__hours"><span>Horário</span>Quarta, Quinta, Sexta, Sábado e Domingo · 18h às 23h</p>
+            <a class="btn btn--ghost-dark loc__route" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Francisca+J%C3%BAlia%2C+340%2C+Santana%2C+S%C3%A3o+Paulo+-+SP" target="_blank" rel="noopener noreferrer">Como chegar</a>
+          </div>
+          <div class="map" id="mapa">
+            <div class="map__prompt">
+              <button type="button" class="btn btn--ghost map__load">Carregar mapa do Google</button>
+              <p class="map__note">O mapa é servido pelo Google, que recebe o seu IP ao carregar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER COMPLETO ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="logo.webp" alt="3B Burguers" width="150" height="150" loading="lazy">
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h3 class="footer__title">Endereço</h3>
+          <address class="footer__address">
+            Rua Francisca Júlia, 340<br>
+            Santana · São Paulo — SP<br>
+            02403-011
+          </address>
+          <p class="footer__hours">Quarta, Quinta, Sexta, Sábado e Domingo<br>18h às 23h</p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Navegação</h3>
+          <ul class="footer__links">
+            <li><a href="#cardapio">Cardápio</a></li>
+            <li><a href="#como-pedir">Como pedir</a></li>
+            <li><a href="#localizacao">Localização</a></li>
+            <li><a href="https://3bburguers.menudino.com/" target="_blank" rel="noopener noreferrer">App Oficial</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Institucional</h3>
+          <ul class="footer__links">
+            <li><a href="privacidade.html">Política de privacidade</a></li>
+            <li><a href="termos.html">Termos de uso</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+            <li><button type="button" data-cookie-config>Preferências de cookies</button></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Redes e Contato</h3>
+          <ul class="footer__links">
+            <li><a href="https://www.instagram.com/3bburguers/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><button type="button" data-whatsapp>WhatsApp</button></li>
+          </ul>
+          <h3 class="footer__title footer__title--mt">Pagamento</h3>
+          <p class="footer__pay">Cartões de Débito · Crédito · PIX</p>
+        </div>
+      </div>
+
+      <p class="footer__credit">DESENVOLVIDO por <a href="https://redesigner.com.br" target="_blank" rel="noopener noreferrer">REDESIGNER PPM</a></p>
+    </div>
+  </footer>
+
+  <!-- ===== BARRA DO CARRINHO ===== -->
+  <button type="button" class="cart-bar" id="cart-bar" hidden>
+    <span class="cart-bar__count" id="cart-count">0</span>
+    <span class="cart-bar__label">Ver pedido</span>
+    <span class="cart-bar__total" id="cart-total"></span>
+  </button>
+
+  <!-- ===== WHATSAPP FLUTUANTE ===== -->
+  <button class="whatsapp-float" type="button" aria-label="Falar no WhatsApp" data-whatsapp>
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </button>
+
+  <!-- ===== MODAIS ===== -->
+  <!-- Modal do Carrinho -->
+  <dialog id="modal-carrinho" class="modal" aria-labelledby="carrinho-title">
+    <div class="modal__content">
+      <header class="modal__head">
+        <span class="modal__eyebrow">Seu pedido</span>
+        <h2 id="carrinho-title">Revise <em>antes</em> de enviar</h2>
+      </header>
+      <ul class="cart-list" id="cart-list"></ul>
+      <p class="cart-note" id="cart-note" hidden>Itens sem valor no site serão confirmados pela loja no WhatsApp.</p>
+      <p class="cart-sum"><span>Total parcial</span><strong id="cart-sum"></strong></p>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="cart-send">Enviar pelo WhatsApp</button>
+        <button type="button" class="btn btn--ghost-dark" data-fechar>Continuar escolhendo</button>
+        <button type="button" class="btn btn--text" id="cart-clear">Limpar pedido</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Modal do WhatsApp -->
+  <dialog id="modal-whatsapp" class="modal" aria-labelledby="wa-title">
+    <div class="modal__content">
+      <header class="modal__head">
+        <span class="modal__eyebrow">Compartilhamento</span>
+        <h2 id="wa-title">Abrir o <em>WhatsApp</em>?</h2>
+      </header>
+      <p>A conversa abrirá no WhatsApp e poderá envolver compartilhamento de dados com esse serviço, como seu número e a mensagem enviada.</p>
+      <p class="modal__error" id="wa-error" role="alert" hidden></p>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="wa-confirm">Continuar</button>
+        <button type="button" class="btn btn--ghost-dark" data-fechar>Cancelar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Banner de Cookies -->
+  <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies" hidden>
+    <p>Usamos cookies necessários para o site funcionar. Os demais só com a sua permissão. <a href="cookies.html" class="cookie-banner__link">Saiba mais</a></p>
+    <div class="cookie-banner__actions">
+      <button type="button" class="btn btn--small btn--light" data-cookie-accept>Aceitar</button>
+      <button type="button" class="btn btn--small btn--light" data-cookie-reject>Rejeitar não essenciais</button>
+      <button type="button" class="btn btn--small btn--light" data-cookie-config>Configurar</button>
+    </div>
+  </div>
+
+  <!-- Modal de Preferências de Cookies -->
+  <dialog id="modal-cookies" class="modal" aria-labelledby="cookies-title">
+    <div class="modal__content">
+      <header class="modal__head">
+        <span class="modal__eyebrow">Cookies</span>
+        <h2 id="cookies-title">Suas <em>preferências</em></h2>
+      </header>
+      <ul class="cookie-list">
+        <li><label><input type="checkbox" checked disabled> <span><strong>Necessários</strong> Guardam sua escolha de cookies. Sempre ativos.</span></label></li>
+        <li><label><input type="checkbox" id="ck-preferences"> <span><strong>Preferências</strong> Lembram ajustes de uso.</span></label></li>
+        <li><label><input type="checkbox" id="ck-analytics"> <span><strong>Estatística</strong> Medem visitas.</span></label></li>
+        <li><label><input type="checkbox" id="ck-marketing"> <span><strong>Marketing</strong> Anúncios.</span></label></li>
+      </ul>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="cookies-save">Salvar escolha</button>
+        <button type="button" class="btn btn--ghost-dark" data-fechar>Fechar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dados Estruturados para o Google (SEO Local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "3B Burguers",
+    "servesCuisine": "Hambúrguer artesanal",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Francisca Júlia, 340",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "postalCode": "02403-011",
+      "addressCountry": "BR"
+    },
+    "telephone": "+5511995988596",
+    "sameAs": ["https://www.instagram.com/3bburguers/"],
+    "openingHours": "We-Su 18:00-23:00"
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  PROJETO : 3B Burguers
+  AUTORIA : REDESIGNER PPM · redesigner.com.br
+  ARQUIVO : termos.html · Versão 3.7.0
+  ============================================================================
+  NOTAS DE IMPLEMENTAÇÃO:
+  - Usa o mesmo style.css e script.js da index (header, rodapé, cookies, WhatsApp).
+  - Não carrega cardapio.js: estas páginas não têm cardápio nem carrinho.
+  - Textos com [INSERIR DADO REAL] devem ser preenchidos pela loja.
+  - Revisão jurídica recomendada antes de publicar.
+  ============================================================================
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Termos de uso | 3B Burguers</title>
+  <meta name="description" content="Regras para usar o cardápio digital da 3B Burguers: como o pedido segue para o WhatsApp, preços, entrega, pagamento e cancelamento.">
+
+  <!-- Site em avaliação: não deve ser indexado. Remover a linha abaixo ao publicar. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Ícones -->
+  <link rel="icon" type="image/webp" sizes="32x32" href="favicon-32.webp">
+  <link rel="icon" type="image/webp" sizes="192x192" href="favicon-192.webp">
+  <meta name="theme-color" content="#0F0D0B">
+
+  <!-- Tipografia: Anton (títulos) + Fraunces (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet">
+
+  <!-- Estilos e script (os mesmos da index) -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- ===== HEADER / MENU ===== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="logo.webp" alt="3B Burguers, início" width="150" height="150">
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <button class="header__toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+          <span class="header__toggle-icon" aria-hidden="true"></span>
+          <span class="sr-only">Abrir menu</span>
+        </button>
+
+        <ul id="menu-principal" class="header__menu">
+          <li><a href="index.html#cardapio">Cardápio</a></li>
+          <li><a href="index.html#como-pedir">Como pedir</a></li>
+          <li><a href="index.html#localizacao">Localização</a></li>
+          <li><button type="button" class="header__cta" data-whatsapp>Peça agora</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== TOPO DA PÁGINA ===== -->
+    <section class="legal-hero" aria-labelledby="legal-title">
+      <div class="container">
+        <span class="section__eyebrow section__eyebrow--light">Institucional</span>
+        <h1 id="legal-title" class="section__title">Termos de <em>uso</em></h1>
+        <p class="legal-hero__meta">Atualizado em <time datetime="2026-12-01">1 de dezembro de 2026</time></p>
+      </div>
+    </section>
+
+    <!-- ===== CONTEÚDO ===== -->
+    <div class="legal">
+      <div class="container legal__layout">
+        <nav class="legal__toc" aria-label="Nesta página">
+          <p class="legal__toc-title">Nesta página</p>
+          <ol>
+            <li><a href="#sobre">O que é este site</a></li>
+            <li><a href="#pedido">Como funciona o pedido</a></li>
+            <li><a href="#precos">Preços, disponibilidade e fotos</a></li>
+            <li><a href="#entrega">Entrega, retirada e pagamento</a></li>
+            <li><a href="#cancelamento">Cancelamentos e trocas</a></li>
+            <li><a href="#uso">Uso do site</a></li>
+            <li><a href="#conteudo">Conteúdo e marca</a></li>
+            <li><a href="#terceiros">Links de terceiros</a></li>
+            <li><a href="#mudancas">Mudanças nestes termos</a></li>
+            <li><a href="#foro">Lei aplicável</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ol>
+        </nav>
+
+        <div class="legal__body">
+          <!-- Remover este aviso ao publicar -->
+          <div class="legal__aviso">
+            <p>Este texto descreve como o site funciona hoje. <mark class="legal__pendente">[REVISÃO JURÍDICA RECOMENDADA]</mark> antes da publicação, e os campos marcados precisam ser preenchidos pela loja.</p>
+          </div>
+
+          <section id="sobre">
+            <h2>O que é este site</h2>
+            <p>Este é o cardápio digital da 3B Burguers, hamburgueria em Santana, São Paulo. Ele mostra os produtos e ajuda você a montar um pedido, que segue para a loja pelo WhatsApp. O site não fecha a venda e não recebe pagamento.</p>
+            <ul>
+              <li><strong>Empresa:</strong> <mark class="legal__pendente">[INSERIR DADO REAL: razão social e CNPJ]</mark></li>
+              <li><strong>Endereço:</strong> Rua Francisca Júlia, 340, Santana, São Paulo – SP, 02403-011</li>
+            </ul>
+            <p>Ao usar o site, você concorda com estes termos. Se não concordar, é só não usar.</p>
+          </section>
+
+          <section id="pedido">
+            <h2>Como funciona o pedido</h2>
+            <p>Você escolhe os itens, revisa o pedido no carrinho e envia pelo WhatsApp. A mensagem já vai pronta, com os itens e o total parcial. O pedido só vale depois que a loja responder confirmando o valor final e o prazo.</p>
+            <p>Itens marcados como “valor a confirmar” têm o preço informado pela loja na conversa. O total do site é parcial: soma apenas os itens com preço publicado.</p>
+          </section>
+
+          <section id="precos">
+            <h2>Preços, disponibilidade e fotos</h2>
+            <ul>
+              <li>Os preços estão em reais e podem mudar. Vale o valor confirmado pela loja na conversa.</li>
+              <li>Algum item pode estar em falta no momento do pedido. A loja avisa e combina uma alternativa com você.</li>
+              <li>Se houver erro evidente de preço ou descrição no site, a loja avisa antes de confirmar o pedido.</li>
+              <li>As fotos são ilustrativas. A montagem final pode variar um pouco.</li>
+            </ul>
+          </section>
+
+          <section id="entrega">
+            <h2>Entrega, retirada e pagamento</h2>
+            <p>Entrega ou retirada, forma de pagamento e horário são combinados direto com a loja, na conversa do WhatsApp. Uma eventual taxa de entrega não entra no total do site e é informada na conversa.</p>
+            <ul>
+              <li><strong>Formas de pagamento:</strong> cartão de débito, cartão de crédito e PIX.</li>
+              <li><strong>Funcionamento:</strong> quarta a domingo, das 18h às 23h. O selo “Aberto agora” do site é só uma indicação.</li>
+              <li><strong>Área e prazo de entrega:</strong> <mark class="legal__pendente">[INSERIR DADO REAL: área de entrega e prazo médio]</mark></li>
+            </ul>
+          </section>
+
+          <section id="cancelamento">
+            <h2>Cancelamentos e trocas</h2>
+            <p>Para cancelar ou alterar um pedido, avise a loja pelo WhatsApp o quanto antes. Se o produto chegar com problema ou diferente do combinado, fale com a loja na mesma conversa. Os direitos previstos no Código de Defesa do Consumidor (Lei nº 8.078/1990) continuam valendo.</p>
+          </section>
+
+          <section id="uso">
+            <h2>Uso do site</h2>
+            <p>Use o site para consultar o cardápio e fazer pedidos. Não é permitido usá-lo para fins ilegais, tentar atrapalhar seu funcionamento ou copiar o conteúdo em massa com robôs.</p>
+          </section>
+
+          <section id="conteudo">
+            <h2>Conteúdo e marca</h2>
+            <p>Textos, fotos, logotipo e identidade visual da 3B Burguers pertencem à loja ou são usados com autorização. Para reproduzir qualquer parte, peça permissão antes. O site foi desenvolvido pela <a href="https://redesigner.com.br" target="_blank" rel="noopener noreferrer">REDESIGNER PPM</a>.</p>
+          </section>
+
+          <section id="terceiros">
+            <h2>Links de terceiros</h2>
+            <p>O site leva a serviços de terceiros, como WhatsApp, Google Maps, Instagram e o app oficial (Menudino). Cada um tem regras próprias, e a loja não controla o que acontece neles. Sobre dados pessoais, veja a <a href="privacidade.html">política de privacidade</a>.</p>
+          </section>
+
+          <section id="mudancas">
+            <h2>Mudanças nestes termos</h2>
+            <p>A loja pode atualizar estes termos. A data no topo da página mostra a versão em vigor. Pedidos já confirmados seguem as condições combinadas na conversa.</p>
+          </section>
+
+          <section id="foro">
+            <h2>Lei aplicável</h2>
+            <p>Estes termos seguem as leis do Brasil. Qualquer disputa pode ser levada ao foro do domicílio do consumidor, como prevê o Código de Defesa do Consumidor.</p>
+          </section>
+
+          <section id="contato">
+            <h2>Contato</h2>
+            <ul>
+              <li><strong>WhatsApp:</strong> (11) 99598-8596</li>
+              <li><strong>E-mail:</strong> <mark class="legal__pendente">[INSERIR DADO REAL: e-mail de atendimento]</mark></li>
+              <li><strong>Endereço:</strong> Rua Francisca Júlia, 340, Santana, São Paulo – SP</li>
+            </ul>
+            <div class="legal__acoes">
+              <button type="button" class="btn btn--primary" data-whatsapp>Falar pelo WhatsApp</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER COMPLETO ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="logo.webp" alt="3B Burguers" width="150" height="150" loading="lazy">
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h3 class="footer__title">Endereço</h3>
+          <address class="footer__address">
+            Rua Francisca Júlia, 340<br>
+            Santana · São Paulo — SP<br>
+            02403-011
+          </address>
+          <p class="footer__hours">Quarta, Quinta, Sexta, Sábado e Domingo<br>18h às 23h</p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Navegação</h3>
+          <ul class="footer__links">
+            <li><a href="index.html#cardapio">Cardápio</a></li>
+            <li><a href="index.html#como-pedir">Como pedir</a></li>
+            <li><a href="index.html#localizacao">Localização</a></li>
+            <li><a href="https://3bburguers.menudino.com/" target="_blank" rel="noopener noreferrer">App Oficial</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Institucional</h3>
+          <ul class="footer__links">
+            <li><a href="privacidade.html">Política de privacidade</a></li>
+            <li><a href="termos.html">Termos de uso</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+            <li><button type="button" data-cookie-config>Preferências de cookies</button></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Redes e Contato</h3>
+          <ul class="footer__links">
+            <li><a href="https://www.instagram.com/3bburguers/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><button type="button" data-whatsapp>WhatsApp</button></li>
+          </ul>
+          <h3 class="footer__title footer__title--mt">Pagamento</h3>
+          <p class="footer__pay">Cartões de Débito · Crédito · PIX</p>
+        </div>
+      </div>
+
+      <p class="footer__credit">DESENVOLVIDO por <a href="https://redesigner.com.br" target="_blank" rel="noopener noreferrer">REDESIGNER PPM</a></p>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLUTUANTE ===== -->
+  <button class="whatsapp-float" type="button" aria-label="Falar no WhatsApp" data-whatsapp>
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </button>
+
+  <!-- ===== MODAIS ===== -->
+  <!-- Modal do WhatsApp -->
+  <dialog id="modal-whatsapp" class="modal" aria-labelledby="wa-title">
+    <div class="modal__content">
+      <header class="modal__head">
+        <span class="modal__eyebrow">Compartilhamento</span>
+        <h2 id="wa-title">Abrir o <em>WhatsApp</em>?</h2>
+      </header>
+      <p>A conversa abrirá no WhatsApp e poderá envolver compartilhamento de dados com esse serviço, como seu número e a mensagem enviada.</p>
+      <p class="modal__error" id="wa-error" role="alert" hidden></p>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="wa-confirm">Continuar</button>
+        <button type="button" class="btn btn--ghost-dark" data-fechar>Cancelar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Banner de Cookies -->
+  <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies" hidden>
+    <p>Usamos cookies necessários para o site funcionar. Os demais só com a sua permissão. <a href="cookies.html" class="cookie-banner__link">Saiba mais</a></p>
+    <div class="cookie-banner__actions">
+      <button type="button" class="btn btn--small btn--light" data-cookie-accept>Aceitar</button>
+      <button type="button" class="btn btn--small btn--light" data-cookie-reject>Rejeitar não essenciais</button>
+      <button type="button" class="btn btn--small btn--light" data-cookie-config>Configurar</button>
+    </div>
+  </div>
+
+  <!-- Modal de Preferências de Cookies -->
+  <dialog id="modal-cookies" class="modal" aria-labelledby="cookies-title">
+    <div class="modal__content">
+      <header class="modal__head">
+        <span class="modal__eyebrow">Cookies</span>
+        <h2 id="cookies-title">Suas <em>preferências</em></h2>
+      </header>
+      <ul class="cookie-list">
+        <li><label><input type="checkbox" checked disabled> <span><strong>Necessários</strong> Guardam sua escolha de cookies. Sempre ativos.</span></label></li>
+        <li><label><input type="checkbox" id="ck-preferences"> <span><strong>Preferências</strong> Lembram ajustes de uso.</span></label></li>
+        <li><label><input type="checkbox" id="ck-analytics"> <span><strong>Estatística</strong> Medem visitas.</span></label></li>
+        <li><label><input type="checkbox" id="ck-marketing"> <span><strong>Marketing</strong> Anúncios.</span></label></li>
+      </ul>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="cookies-save">Salvar escolha</button>
+        <button type="button" class="btn btn--ghost-dark" data-fechar>Fechar</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

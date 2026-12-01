@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  PROJETO : 3B Burguers
+  AUTORIA : REDESIGNER PPM · redesigner.com.br
+  ARQUIVO : cookies.html · Versão 3.7.0
+  ============================================================================
+  NOTAS DE IMPLEMENTAÇÃO:
+  - Usa o mesmo style.css e script.js da index (header, rodapé, cookies, WhatsApp).
+  - Não carrega cardapio.js: estas páginas não têm cardápio nem carrinho.
+  - Textos com [INSERIR DADO REAL] devem ser preenchidos pela loja.
+  - Revisão jurídica recomendada antes de publicar.
+  ============================================================================
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Política de cookies | 3B Burguers</title>
+  <meta name="description" content="O que o site da 3B Burguers grava no seu navegador, quais serviços de terceiros entram em contato e como mudar sua escolha.">
+
+  <!-- Site em avaliação: não deve ser indexado. Remover a linha abaixo ao publicar. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Ícones -->
+  <link rel="icon" type="image/webp" sizes="32x32" href="favicon-32.webp">
+  <link rel="icon" type="image/webp" sizes="192x192" href="favicon-192.webp">
+  <meta name="theme-color" content="#0F0D0B">
+
+  <!-- Tipografia: Anton (títulos) + Fraunces (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet">
+
+  <!-- Estilos e script (os mesmos da index) -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- ===== HEADER / MENU ===== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="logo.webp" alt="3B Burguers, início" width="150" height="150">
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <button class="header__toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+          <span class="header__toggle-icon" aria-hidden="true"></span>
+          <span class="sr-only">Abrir menu</span>
+        </button>
+
+        <ul id="menu-principal" class="header__menu">
+          <li><a href="index.html#cardapio">Cardápio</a></li>
+          <li><a href="index.html#como-pedir">Como pedir</a></li>
+          <li><a href="index.html#localizacao">Localização</a></li>
+          <li><button type="button" class="header__cta" data-whatsapp>Peça agora</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== TOPO DA PÁGINA ===== -->
+    <section class="legal-hero" aria-labelledby="legal-title">
+      <div class="container">
+        <span class="section__eyebrow section__eyebrow--light">Institucional</span>
+        <h1 id="legal-title" class="section__title">Política de <em>cookies</em></h1>
+        <p class="legal-hero__meta">Atualizado em <time datetime="2026-12-01">1 de dezembro de 2026</time></p>
+      </div>
+    </section>
+
+    <!-- ===== CONTEÚDO ===== -->
+    <div class="legal">
+      <div class="container legal__layout">
+        <nav class="legal__toc" aria-label="Nesta página">
+          <p class="legal__toc-title">Nesta página</p>
+          <ol>
+            <li><a href="#armazenamento">O que o site grava</a></li>
+            <li><a href="#terceiros">Serviços de terceiros</a></li>
+            <li><a href="#categorias">As categorias do aviso</a></li>
+            <li><a href="#escolha">Como mudar sua escolha</a></li>
+            <li><a href="#duvidas">Dúvidas</a></li>
+          </ol>
+        </nav>
+
+        <div class="legal__body">
+          <!-- Remover este aviso ao publicar -->
+          <div class="legal__aviso">
+            <p>Este texto descreve como o site funciona hoje. <mark class="legal__pendente">[REVISÃO JURÍDICA RECOMENDADA]</mark> antes da publicação, e os campos marcados precisam ser preenchidos pela loja.</p>
+          </div>
+
+          <section id="armazenamento">
+            <h2>O que o site grava</h2>
+            <p>O site não cria cookies próprios. Ele usa o armazenamento local do navegador (<code>localStorage</code>) para uma única coisa: lembrar o que você escolheu no aviso de cookies, para não perguntar de novo a cada visita.</p>
+            <div class="legal__tabela" role="region" aria-label="Itens gravados no navegador" tabindex="0">
+              <table>
+                <thead>
+                  <tr><th scope="col">Item</th><th scope="col">Categoria</th><th scope="col">Para que serve</th><th scope="col">Duração</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><code>3b_cookie_consent</code></td>
+                    <td>Necessário</td>
+                    <td>Guarda sua escolha por categoria, a data e a versão do aviso.</td>
+                    <td>Até você limpar os dados do navegador ou o texto do aviso mudar.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="terceiros">
+            <h2>Serviços de terceiros</h2>
+            <p>Alguns serviços de fora entram em contato com seu navegador. Só o primeiro da lista acontece sem uma ação sua.</p>
+            <div class="legal__tabela" role="region" aria-label="Serviços de terceiros usados no site" tabindex="0">
+              <table>
+                <thead>
+                  <tr><th scope="col">Serviço</th><th scope="col">Quando carrega</th><th scope="col">O que recebe</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Google Fonts</td>
+                    <td>Ao abrir qualquer página</td>
+                    <td>Seu IP e dados do navegador, para entregar as fontes do site.</td>
+                  </tr>
+                  <tr>
+                    <td>Google Maps (mapa na página)</td>
+                    <td>Só depois do clique em “Carregar mapa do Google”</td>
+                    <td>Seu IP e dados do navegador. O Google pode gravar cookies próprios.</td>
+                  </tr>
+                  <tr>
+                    <td>Google Maps (“Como chegar”)</td>
+                    <td>Só ao clicar. Abre em outra aba.</td>
+                    <td>Passam a valer as regras do Google.</td>
+                  </tr>
+                  <tr>
+                    <td>WhatsApp</td>
+                    <td>Só depois de você confirmar a abertura da conversa</td>
+                    <td>Seu número e a mensagem enviada.</td>
+                  </tr>
+                  <tr>
+                    <td>Menudino e Instagram</td>
+                    <td>Só ao clicar nos links</td>
+                    <td>Passam a valer as regras de cada serviço.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="categorias">
+            <h2>As categorias do aviso</h2>
+            <ul>
+              <li><strong>Necessários:</strong> sempre ativos. Guardam a sua escolha.</li>
+              <li><strong>Preferências, Estatística e Marketing:</strong> o aviso permite escolher cada uma, mas hoje o site não carrega nenhuma ferramenta dessas categorias. Se a loja adicionar alguma, como análise de visitas, ela só funcionará depois do seu consentimento.</li>
+            </ul>
+          </section>
+
+          <section id="escolha">
+            <h2>Como mudar sua escolha</h2>
+            <p>Você pode mudar a escolha quando quiser, pelo botão abaixo ou pelo link “Preferências de cookies” no rodapé de qualquer página. Para apagar o que o site gravou, limpe os dados do site nas configurações de privacidade do navegador. O aviso volta a aparecer na próxima visita.</p>
+            <div class="legal__acoes">
+              <button type="button" class="btn btn--primary" data-cookie-config>Abrir preferências de cookies</button>
+            </div>
+          </section>
+
+          <section id="duvidas">
+            <h2>Dúvidas</h2>
+            <p>Para saber como tratamos seus dados em geral, leia a <a href="privacidade.html">política de privacidade</a>. Para falar com a loja, use o botão de WhatsApp desta página.</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER COMPLETO ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="logo.webp" alt="3B Burguers" width="150" height="150" loading="lazy">
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h3 class="footer__title">Endereço</h3>
+          <address class="footer__address">
+            Rua Francisca Júlia, 340<br>
+            Santana · São Paulo — SP<br>
+            02403-011
+          </address>
+          <p class="footer__hours">Quarta, Quinta, Sexta, Sábado e Domingo<br>18h às 23h</p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Navegação</h3>
+          <ul class="footer__links">
+            <li><a href="index.html#cardapio">Cardápio</a></li>
+            <li><a href="index.html#como-pedir">Como pedir</a></li>
+            <li><a href="index.html#localizacao">Localização</a></li>
+            <li><a href="https://3bburguers.menudino.com/" target="_blank" rel="noopener noreferrer">App Oficial</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Institucional</h3>
+          <ul class="footer__links">
+            <li><a href="privacidade.html">Política de privacidade</a></li>
+            <li><a href="termos.html">Termos de uso</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+            <li><button type="button" data-cookie-config>Preferências de cookies</button></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Redes e Contato</h3>
+          <ul class="footer__links">
+            <li><a href="https://www.instagram.com/3bburguers/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><button type="button" data-whatsapp>WhatsApp</button></li>
+          </ul>
+          <h3 class="footer__title footer__title--mt">Pagamento</h3>
+          <p class="footer__pay">Cartões de Débito · Crédito · PIX</p>
+        </div>
+      </div>
+
+      <p class="footer__credit">DESENVOLVIDO por <a href="https://redesigner.com.br" target="_blank" rel="noopener noreferrer">REDESIGNER PPM</a></p>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLUTUANTE ===== -->
+  <button class="whatsapp-float" type="button" aria-label="Falar no WhatsApp" data-whatsapp>
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </button>
+
+  <!-- ===== MODAIS ===== -->
+  <!-- Modal do WhatsApp -->
+  <dialog id="modal-whatsapp" class="modal" aria-labelledby="wa-title">
+    <div class="modal__content">
+      <header class="modal__head">
+        <span class="modal__eyebrow">Compartilhamento</span>
+        <h2 id="wa-title">Abrir o <em>WhatsApp</em>?</h2>
+      </header>
+      <p>A conversa abrirá no WhatsApp e poderá envolver compartilhamento de dados com esse serviço, como seu número e a mensagem enviada.</p>
+      <p class="modal__error" id="wa-error" role="alert" hidden></p>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="wa-confirm">Continuar</button>
+        <button type="button" class="btn btn--ghost-dark" data-fechar>Cancelar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Banner de Cookies -->
+  <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies" hidden>
+    <p>Usamos cookies necessários para o site funcionar. Os demais só com a sua permissão. <a href="cookies.html" class="cookie-banner__link">Saiba mais</a></p>
+    <div class="cookie-banner__actions">
+      <button type="button" class="btn btn--small btn--light" data-cookie-accept>Aceitar</button>
+      <button type="button" class="btn btn--small btn--light" data-cookie-reject>Rejeitar não essenciais</button>
+      <button type="button" class="btn btn--small btn--light" data-cookie-config>Configurar</button>
+    </div>
+  </div>
+
+  <!-- Modal de Preferências de Cookies -->
+  <dialog id="modal-cookies" class="modal" aria-labelledby="cookies-title">
+    <div class="modal__content">
+      <header class="modal__head">
+        <span class="modal__eyebrow">Cookies</span>
+        <h2 id="cookies-title">Suas <em>preferências</em></h2>
+      </header>
+      <ul class="cookie-list">
+        <li><label><input type="checkbox" checked disabled> <span><strong>Necessários</strong> Guardam sua escolha de cookies. Sempre ativos.</span></label></li>
+        <li><label><input type="checkbox" id="ck-preferences"> <span><strong>Preferências</strong> Lembram ajustes de uso.</span></label></li>
+        <li><label><input type="checkbox" id="ck-analytics"> <span><strong>Estatística</strong> Medem visitas.</span></label></li>
+        <li><label><input type="checkbox" id="ck-marketing"> <span><strong>Marketing</strong> Anúncios.</span></label></li>
+      </ul>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="cookies-save">Salvar escolha</button>
+        <button type="button" class="btn btn--ghost-dark" data-fechar>Fechar</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  PROJETO : 3B Burguers
+  AUTORIA : REDESIGNER PPM · redesigner.com.br
+  ARQUIVO : privacidade.html · Versão 3.7.0
+  ============================================================================
+  NOTAS DE IMPLEMENTAÇÃO:
+  - Usa o mesmo style.css e script.js da index (header, rodapé, cookies, WhatsApp).
+  - Não carrega cardapio.js: estas páginas não têm cardápio nem carrinho.
+  - Textos com [INSERIR DADO REAL] devem ser preenchidos pela loja.
+  - Revisão jurídica recomendada antes de publicar.
+  ============================================================================
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Política de privacidade | 3B Burguers</title>
+  <meta name="description" content="Como a 3B Burguers trata dados no site: o que passa pelo WhatsApp, o que fica no seu aparelho e quais são os seus direitos pela LGPD.">
+
+  <!-- Site em avaliação: não deve ser indexado. Remover a linha abaixo ao publicar. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Ícones -->
+  <link rel="icon" type="image/webp" sizes="32x32" href="favicon-32.webp">
+  <link rel="icon" type="image/webp" sizes="192x192" href="favicon-192.webp">
+  <meta name="theme-color" content="#0F0D0B">
+
+  <!-- Tipografia: Anton (títulos) + Fraunces (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet">
+
+  <!-- Estilos e script (os mesmos da index) -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- ===== HEADER / MENU ===== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="logo.webp" alt="3B Burguers, início" width="150" height="150">
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <button class="header__toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+          <span class="header__toggle-icon" aria-hidden="true"></span>
+          <span class="sr-only">Abrir menu</span>
+        </button>
+
+        <ul id="menu-principal" class="header__menu">
+          <li><a href="index.html#cardapio">Cardápio</a></li>
+          <li><a href="index.html#como-pedir">Como pedir</a></li>
+          <li><a href="index.html#localizacao">Localização</a></li>
+          <li><button type="button" class="header__cta" data-whatsapp>Peça agora</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== TOPO DA PÁGINA ===== -->
+    <section class="legal-hero" aria-labelledby="legal-title">
+      <div class="container">
+        <span class="section__eyebrow section__eyebrow--light">Institucional</span>
+        <h1 id="legal-title" class="section__title">Política de <em>privacidade</em></h1>
+        <p class="legal-hero__meta">Atualizado em <time datetime="2026-12-01">1 de dezembro de 2026</time></p>
+      </div>
+    </section>
+
+    <!-- ===== CONTEÚDO ===== -->
+    <div class="legal">
+      <div class="container legal__layout">
+        <nav class="legal__toc" aria-label="Nesta página">
+          <p class="legal__toc-title">Nesta página</p>
+          <ol>
+            <li><a href="#responsavel">Quem é o responsável</a></li>
+            <li><a href="#dados">Quais dados tratamos</a></li>
+            <li><a href="#bases">Para que usamos seus dados</a></li>
+            <li><a href="#compartilhamento">Com quem os dados passam</a></li>
+            <li><a href="#cookies">Cookies e armazenamento</a></li>
+            <li><a href="#prazos">Por quanto tempo guardamos</a></li>
+            <li><a href="#direitos">Seus direitos</a></li>
+            <li><a href="#seguranca">Segurança</a></li>
+            <li><a href="#criancas">Crianças e adolescentes</a></li>
+            <li><a href="#mudancas">Mudanças nesta política</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ol>
+        </nav>
+
+        <div class="legal__body">
+          <!-- Remover este aviso ao publicar -->
+          <div class="legal__aviso">
+            <p>Este texto descreve como o site funciona hoje. <mark class="legal__pendente">[REVISÃO JURÍDICA RECOMENDADA]</mark> antes da publicação, e os campos marcados precisam ser preenchidos pela loja.</p>
+          </div>
+
+          <section id="responsavel">
+            <h2>Quem é o responsável</h2>
+            <p>Esta política vale para o site da 3B Burguers e segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, a LGPD). O controlador, ou seja, quem decide como os dados são tratados, é a empresa dona da 3B Burguers.</p>
+            <ul>
+              <li><strong>Empresa:</strong> <mark class="legal__pendente">[INSERIR DADO REAL: razão social e CNPJ]</mark></li>
+              <li><strong>Endereço:</strong> Rua Francisca Júlia, 340, Santana, São Paulo – SP, 02403-011</li>
+              <li><strong>Encarregado pelo tratamento de dados:</strong> <mark class="legal__pendente">[INSERIR DADO REAL: nome e e-mail do encarregado]</mark></li>
+            </ul>
+          </section>
+
+          <section id="dados">
+            <h2>Quais dados tratamos</h2>
+            <p>O site não tem formulário, login nem cadastro. Você vê o cardápio sem se identificar. Os dados que passam por aqui são estes:</p>
+            <ul>
+              <li><strong>Seu pedido.</strong> Os itens escolhidos ficam só na memória do navegador, no seu aparelho. Se você recarregar ou fechar a página, o pedido some. Nada disso é enviado ao site.</li>
+              <li><strong>A mensagem de WhatsApp.</strong> Ao confirmar o envio, a loja recebe seu número de telefone, o nome do seu perfil no WhatsApp e o texto da mensagem, incluindo o que você escrever a mais, como endereço de entrega ou observações.</li>
+              <li><strong>Sua escolha de cookies.</strong> O navegador guarda quais categorias você aceitou, a data da escolha e a versão do aviso.</li>
+              <li><strong>Dados técnicos de acesso.</strong> Como em qualquer site, o servidor de hospedagem pode registrar endereço IP, data e hora, navegador e página acessada. Hospedagem: <mark class="legal__pendente">[INSERIR DADO REAL: provedor de hospedagem]</mark>.</li>
+            </ul>
+          </section>
+
+          <section id="bases">
+            <h2>Para que usamos seus dados</h2>
+            <p>Cada uso tem uma base legal prevista no art. 7º da LGPD:</p>
+            <ul>
+              <li><strong>Receber e atender seu pedido</strong>, combinando valor, entrega ou retirada e pagamento pelo WhatsApp: procedimentos preliminares a pedido seu e execução do pedido (art. 7º, V).</li>
+              <li><strong>Lembrar sua escolha de cookies:</strong> legítimo interesse em respeitar o que você decidiu (art. 7º, IX).</li>
+              <li><strong>Manter o site seguro e funcionando</strong>, com os registros de acesso do servidor: legítimo interesse (art. 7º, IX).</li>
+              <li><strong>Cumprir obrigações legais</strong>, como as fiscais, quando um pedido é concluído (art. 7º, II).</li>
+              <li><strong>Cookies e ferramentas não essenciais:</strong> só com o seu consentimento (art. 7º, I). Hoje o site não usa nenhuma.</li>
+            </ul>
+          </section>
+
+          <section id="compartilhamento">
+            <h2>Com quem os dados passam</h2>
+            <p>O site não envia seus dados para ninguém sem uma ação sua, com uma exceção: ao abrir qualquer página, o navegador baixa as fontes do Google Fonts, e isso informa seu IP ao Google.</p>
+            <ul>
+              <li><strong>WhatsApp (Meta).</strong> Recebe seu número e a mensagem quando você confirma a abertura da conversa. Veja a <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">política de privacidade do WhatsApp</a>.</li>
+              <li><strong>Google.</strong> O mapa só carrega depois que você clica em “Carregar mapa do Google”. O link “Como chegar” abre o Google Maps em outra aba. Veja a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">política de privacidade do Google</a>.</li>
+              <li><strong>App oficial (Menudino) e Instagram.</strong> São links externos. Ao clicar, você sai do site e passa a seguir as regras de cada serviço.</li>
+            </ul>
+            <p>Google e Meta podem processar dados em outros países. Isso ocorre sob as políticas deles, não sob controle da loja.</p>
+          </section>
+
+          <section id="cookies">
+            <h2>Cookies e armazenamento</h2>
+            <p>O site grava no navegador uma única informação: a sua escolha sobre cookies. Hoje não há ferramenta de estatística nem de publicidade. Os detalhes, com a lista do que é gravado e dos serviços de terceiros, estão na <a href="cookies.html">política de cookies</a>.</p>
+            <div class="legal__acoes">
+              <button type="button" class="btn btn--ghost-dark" data-cookie-config>Preferências de cookies</button>
+            </div>
+          </section>
+
+          <section id="prazos">
+            <h2>Por quanto tempo guardamos</h2>
+            <ul>
+              <li><strong>Pedido no navegador:</strong> até você recarregar ou fechar a página.</li>
+              <li><strong>Escolha de cookies:</strong> até você limpar os dados do navegador ou até o texto do aviso mudar. Nesse caso, pedimos a escolha de novo.</li>
+              <li><strong>Conversa de WhatsApp com a loja:</strong> <mark class="legal__pendente">[INSERIR DADO REAL: prazo de guarda definido pela loja]</mark>. Dados fiscais seguem os prazos da lei.</li>
+              <li><strong>Registros de acesso do servidor:</strong> <mark class="legal__pendente">[INSERIR DADO REAL: prazo de retenção do provedor de hospedagem]</mark>.</li>
+            </ul>
+          </section>
+
+          <section id="direitos">
+            <h2>Seus direitos</h2>
+            <p>O art. 18 da LGPD garante que você pode pedir, a qualquer momento:</p>
+            <ul>
+              <li>confirmação de que tratamos seus dados e acesso a eles;</li>
+              <li>correção de dados incompletos, inexatos ou desatualizados;</li>
+              <li>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados fora da lei;</li>
+              <li>portabilidade dos dados a outro fornecedor;</li>
+              <li>eliminação dos dados tratados com o seu consentimento;</li>
+              <li>informação sobre com quem compartilhamos seus dados;</li>
+              <li>informação sobre a possibilidade de não consentir e suas consequências;</li>
+              <li>revogação do consentimento.</li>
+            </ul>
+            <p>Como o site não guarda cadastro, na prática esses pedidos costumam se referir à conversa de WhatsApp com a loja. Faça o pedido pelos canais da seção <a href="#contato">Contato</a>. Se a resposta não resolver, você pode reclamar à Autoridade Nacional de Proteção de Dados (<a href="https://www.gov.br/anpd" target="_blank" rel="noopener noreferrer">ANPD</a>).</p>
+          </section>
+
+          <section id="seguranca">
+            <h2>Segurança</h2>
+            <p>O site não pede cadastro nem guarda pedidos em banco de dados próprio, o que reduz o que poderia vazar. A loja adota medidas técnicas e administrativas razoáveis para proteger os dados contra acesso não autorizado, perda e uso indevido. Se houver um incidente que possa trazer risco ou dano relevante, a loja avisará as pessoas afetadas e a ANPD, como determina o art. 48 da LGPD.</p>
+          </section>
+
+          <section id="criancas">
+            <h2>Crianças e adolescentes</h2>
+            <p>O site não é voltado a crianças e não pede dados de ninguém. Se a loja perceber que uma criança ou adolescente enviou dados pela conversa, seguirá o art. 14 da LGPD, que exige o consentimento específico de um dos pais ou do responsável legal para tratar dados de crianças.</p>
+          </section>
+
+          <section id="mudancas">
+            <h2>Mudanças nesta política</h2>
+            <p>Quando este texto mudar, a data no topo da página será atualizada. Se a mudança alterar o uso de cookies, o aviso volta a aparecer para você escolher de novo.</p>
+          </section>
+
+          <section id="contato">
+            <h2>Contato</h2>
+            <p>Para exercer seus direitos ou tirar dúvidas sobre seus dados, fale com o encarregado:</p>
+            <ul>
+              <li><strong>E-mail:</strong> <mark class="legal__pendente">[INSERIR DADO REAL: e-mail do encarregado]</mark></li>
+              <li><strong>WhatsApp da loja:</strong> (11) 99598-8596</li>
+              <li><strong>Endereço:</strong> Rua Francisca Júlia, 340, Santana, São Paulo – SP</li>
+            </ul>
+            <div class="legal__acoes">
+              <button type="button" class="btn btn--primary" data-whatsapp>Falar pelo WhatsApp</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER COMPLETO ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="logo.webp" alt="3B Burguers" width="150" height="150" loading="lazy">
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h3 class="footer__title">Endereço</h3>
+          <address class="footer__address">
+            Rua Francisca Júlia, 340<br>
+            Santana · São Paulo — SP<br>
+            02403-011
+          </address>
+          <p class="footer__hours">Quarta, Quinta, Sexta, Sábado e Domingo<br>18h às 23h</p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Navegação</h3>
+          <ul class="footer__links">
+            <li><a href="index.html#cardapio">Cardápio</a></li>
+            <li><a href="index.html#como-pedir">Como pedir</a></li>
+            <li><a href="index.html#localizacao">Localização</a></li>
+            <li><a href="https://3bburguers.menudino.com/" target="_blank" rel="noopener noreferrer">App Oficial</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Institucional</h3>
+          <ul class="footer__links">
+            <li><a href="privacidade.html">Política de privacidade</a></li>
+            <li><a href="termos.html">Termos de uso</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+            <li><button type="button" data-cookie-config>Preferências de cookies</button></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Redes e Contato</h3>
+          <ul class="footer__links">
+            <li><a href="https://www.instagram.com/3bburguers/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><button type="button" data-whatsapp>WhatsApp</button></li>
+          </ul>
+          <h3 class="footer__title footer__title--mt">Pagamento</h3>
+          <p class="footer__pay">Cartões de Débito · Crédito · PIX</p>
+        </div>
+      </div>
+
+      <p class="footer__credit">DESENVOLVIDO por <a href="https://redesigner.com.br" target="_blank" rel="noopener noreferrer">REDESIGNER PPM</a></p>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLUTUANTE ===== -->
+  <button class="whatsapp-float" type="button" aria-label="Falar no WhatsApp" data-whatsapp>
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </button>
+
+  <!-- ===== MODAIS ===== -->
+  <!-- Modal do WhatsApp -->
+  <dialog id="modal-whatsapp" class="modal" aria-labelledby="wa-title">
+    <div class="modal__content">
+      <header class="modal__head">
+        <span class="modal__eyebrow">Compartilhamento</span>
+        <h2 id="wa-title">Abrir o <em>WhatsApp</em>?</h2>
+      </header>
+      <p>A conversa abrirá no WhatsApp e poderá envolver compartilhamento de dados com esse serviço, como seu número e a mensagem enviada.</p>
+      <p class="modal__error" id="wa-error" role="alert" hidden></p>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="wa-confirm">Continuar</button>
+        <button type="button" class="btn btn--ghost-dark" data-fechar>Cancelar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Banner de Cookies -->
+  <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies" hidden>
+    <p>Usamos cookies necessários para o site funcionar. Os demais só com a sua permissão. <a href="cookies.html" class="cookie-banner__link">Saiba mais</a></p>
+    <div class="cookie-banner__actions">
+      <button type="button" class="btn btn--small btn--light" data-cookie-accept>Aceitar</button>
+      <button type="button" class="btn btn--small btn--light" data-cookie-reject>Rejeitar não essenciais</button>
+      <button type="button" class="btn btn--small btn--light" data-cookie-config>Configurar</button>
+    </div>
+  </div>
+
+  <!-- Modal de Preferências de Cookies -->
+  <dialog id="modal-cookies" class="modal" aria-labelledby="cookies-title">
+    <div class="modal__content">
+      <header class="modal__head">
+        <span class="modal__eyebrow">Cookies</span>
+        <h2 id="cookies-title">Suas <em>preferências</em></h2>
+      </header>
+      <ul class="cookie-list">
+        <li><label><input type="checkbox" checked disabled> <span><strong>Necessários</strong> Guardam sua escolha de cookies. Sempre ativos.</span></label></li>
+        <li><label><input type="checkbox" id="ck-preferences"> <span><strong>Preferências</strong> Lembram ajustes de uso.</span></label></li>
+        <li><label><input type="checkbox" id="ck-analytics"> <span><strong>Estatística</strong> Medem visitas.</span></label></li>
+        <li><label><input type="checkbox" id="ck-marketing"> <span><strong>Marketing</strong> Anúncios.</span></label></li>
+      </ul>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="cookies-save">Salvar escolha</button>
+        <button type="button" class="btn btn--ghost-dark" data-fechar>Fechar</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
